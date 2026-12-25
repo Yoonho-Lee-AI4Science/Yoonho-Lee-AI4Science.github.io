@@ -82,7 +82,7 @@ h2 {
 .about-text > p:first-child { margin-top: 0; }
 .portrait {
   grid-area: photo;
-  width: 190px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 10px;
+  width: 210px; height: auto; object-fit: cover; border-radius: 10px;   /* 사진 원래 비율 그대로 표시 */
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
 }
 .about h1 { font-size: 2.1rem; margin: 0 0 4px; }
