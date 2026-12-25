@@ -200,7 +200,7 @@ footer {
 @media (max-width: 680px) {
   body { font-size: 16px; }
   .about { grid-template-columns: minmax(0, 1fr); grid-template-areas: "photo" "head" "text"; row-gap: 16px; }
-  .portrait { width: 200px; justify-self: center; }
+  .portrait { width: min(280px, 80%); justify-self: center; }
   .paper { flex-direction: column; gap: 10px; }
   .thumb { width: 100%; max-width: 360px; }
   .topnav ul { font-size: 0.85rem; gap: 2px 12px; }
